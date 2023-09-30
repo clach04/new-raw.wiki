@@ -1,4 +1,5 @@
-Welcome to the new-raw wiki!
+Code originally imported from https://sourceforge.net/projects/newraw/
+with additional ports also imported https://github.com/clach04/new-raw/branches
 
 Check out:
 
